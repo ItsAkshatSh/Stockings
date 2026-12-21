@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+        <title>Stockings</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Kalam:wght@400;700&display=swap">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+<body>
+    <div id="page-bg" aria-hidden="true"></div>
+
+    <div id="landing">
+        <div id="landing-bg" aria-hidden="true"></div>
+        <div id="landing-card">
+            <h1>Stockings!</h1>
+            <svg class="brush-line" viewBox="0 0 220 16" aria-hidden="true">
+                <path d="M5 10 C42 4 78 13 112 8 C146 3 182 11 215 6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+            <button id="btn-signin" class="primary big"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>Sign in with Google</button>
+        </div>
+    </div>
+
+    <div id="app" class="hidden">
+        <header class="bar">
+        <h1>Stockings</h1>
+        <div class="btns">
+            <span id="owner-banner" style="display:none"><span id="owner-name"></span>'s mantel</span>
+            <button id="btn-mymantel" hidden>My mantel</button>
+            <button id="btn-hang" class="primary">Hang yours</button>
+            <button id="btn-share">Share my link</button>
+            <button id="btn-settings">Settings</button>
+            <button id="btn-help" aria-label="Show the tour">?</button>
+        </div>
+        </header>
+
+        <main>
+            <div class="window">
+                <div class="stage" id="stage">
+                    <div id="layers"></div>
+                    <button id="fire-hit" aria-label="Poke the fire"></button>
+                    <div id="socks"></div>
+                </div>
+                <div id="empty" hidden>
+                    <p id="empty-title"></p>
+                    <button type="button" id="empty-action"></button>
+                </div>
+            </div>
+            <nav class="pager" id="pager">
+                <button id="prev" aria-label="Previous mantel">&#9664;</button>
+                <span id="page-label"></span>
+                <button id="next" aria-label="Next mantel">&#9654;</button>
+            </nav>
+        </main>
+
+        <div class='modal' id='compose' role="dialog" aria-modal="true" aria-labelledby="c-title">
+            <form class="card" id="form">
+                <h2 id="c-title">Hang your sock</h2>
+                <div class="cols">
+                    <div class="pv" id="pv" aria-hidden="true"></div>
+                    <div class="fields">
+                        <fieldset id="f-style">
+                            <legend>Style</legend><div id="variants" class="variants"></div>
+                        </fieldset>
+                        <label>Your name <small>(optional)</small><input id="name" maxlength="24" autocomplete="off"></label>
+                        <label>Your message<textarea id="msg" maxlength="240" rows="4" required placeholder="Write something kind"></textarea></label>
+                        <div class="count"><span id="count">0</span>/240</div>
+                    </div>
+                    </div>
+                <div class="row"><button type="button" data-close>Cancel</button><button id="submit" class="primary">Hang it up</button></div>
+            </form>
+        </div>
+
+        <div class="modal" id="read" role="dialog" aria-modal="true">
+            <div class="card note" id="note">
+                <p class="text" id="r-text"></p><p class="from" id="r-from"></p>
+                <div class="row">
+                    <button id="r-link">Copy link</button>
+                    <button id="r-del" hidden>Take it down</button>
+                    <button data-close class="primary">Close</button>
+                </div>
+            </div>
+        </div><div class="modal" id="settings" role="dialog" aria-modal="true" aria-labelledby="s-title">
+    <div class="card">
+      <h2 id="s-title">Settings</h2>
+      <fieldset id="s-theme">
+        <legend>Fireplace</legend>
+        <div class="themes" id="theme-options"></div>
+      </fieldset>
+      <p id="signed-as">Signed in as <span id="user-name"></span></p>
+      <div class="row">
+        <button type="button" data-close>Close</button>
+        <button type="button" id="btn-signout">Sign out</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" role="status"></div>
+<div id="tour" hidden>
+  <div id="spot"></div>
+  <div id="tip">
+    <b id="t-title"></b><p id="t-body"></p>
+    <div class="row"><small id="t-n"></small><button id="t-skip">Skip</button><button id="t-back">Back</button><button id="t-next" class="primary">Next</button></div>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/tour.js"></script>
+</body></html>
