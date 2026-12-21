@@ -17,7 +17,7 @@ This runs on firebase's live databases and also uses firebase's authentication s
 I have used custom drawn assets by me on ibis paint
 
 <div align='center'>
-
+<img width=40% height=40% src = "https://raw.githubusercontent.com/ItsAkshatSh/Stockings/refs/heads/main/assets/AssetsDrawing.jpg" >
 </div>
 
 ### Website preview!
