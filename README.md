@@ -12,7 +12,13 @@ My personal clone of colormytree.me, by placing Christmas stockings instead of p
 </div>
 
 ### How?
-This runs on firebase
+This runs on firebase's live databases and also uses firebase's authentication so everyone gets their own fireplace
 
+I have used custom drawn assets by me on ibis paint
 
+<div align='center'>
+
+</div>
+
+### Website preview!
 ### Thank you HackClub!
