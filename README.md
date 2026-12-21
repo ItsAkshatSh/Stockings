@@ -21,4 +21,9 @@ I have used custom drawn assets by me on ibis paint
 </div>
 
 ### Website preview!
+
+<div align='center'>
+<img width=100% height=80% src = "https://raw.githubusercontent.com/ItsAkshatSh/Stockings/refs/heads/main/assets/stockings.png" >
+</div>
+
 ### Thank you HackClub!
