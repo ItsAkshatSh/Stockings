@@ -4,9 +4,9 @@
 </h1>
 <div align="center">
 
-![HTML](https://img.shields.io/badge/Made%20with-HTML-07162A)
-![CSS](https://img.shields.io/badge/Made%20with-CSS-07162A)
-![JS](https://img.shields.io/badge/Made%20with-JS-07162A)
+![HTML](https://img.shields.io/badge/Made%20with-HTML-E34C26)
+![CSS](https://img.shields.io/badge/Made%20with-CSS-663399)
+![JS](https://img.shields.io/badge/Made%20with-JS-F1E05A)
 
 My personal clone of colormytree.me, by placing Christmas stockings instead of presents.
 </div>
