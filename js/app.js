@@ -34,11 +34,11 @@ function applyTheme(id){
   theme=t.id;
   const html=SCENE_LAYERS
     .filter(n=>n!=='1b-window'||t.extra)
-    .map(n=>`<img src="assets/backgrounds/${t.id}/${n}.svg" alt=""${/^(3|4)-/.test(n)?' class="fx"':''}>`)
+    .map(n=>`<img src="assets/backgrounds/${t.id}/${n}.png" alt=""${/^(3|4)-/.test(n)?' class="fx"':''}>`)
     .join('');
   $('#layers').innerHTML=html;
   $('#landing-bg').innerHTML=html;
-  $('#page-bg').style.background=`url("assets/backgrounds/${t.id}/1-wall.svg") center bottom / 1200px 900px repeat ${t.wall}`;
+  $('#page-bg').style.background=`url("assets/backgrounds/${t.id}/1-wall.png") center bottom / 1200px 900px repeat ${t.wall}`;
   $$('#theme-options [data-theme]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.theme===t.id));
 }
 applyTheme('brick');
