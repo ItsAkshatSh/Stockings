@@ -23,7 +23,7 @@ I have used custom drawn assets by me on ibis paint
 ### Website preview!
 
 <div align='center'>
-<img width=100% height=80% src = "https://raw.githubusercontent.com/ItsAkshatSh/Stockings/refs/heads/main/assets/stockings.png" >
+<img width=100% height=80% src = "https://github.com/ItsAkshatSh/Stockings/blob/main/assets/preview.png?raw=true" >
 </div>
 
 ### Thank you HackClub!
